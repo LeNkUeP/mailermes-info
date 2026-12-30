@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'GFS Neohellenic';
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/neohellenic-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('fonts/commissioner.woff2') format('woff2');
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #e8ebef; color: #1a2140; font: 1.0625rem/1.65 Commissioner, system-ui, sans-serif; }
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
+header { background: #1a2140; }
+header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; padding-block: 1.25rem; }
+header img { display: block; height: 2rem; }
+header nav a { color: #fff; margin-right: 1.5rem; }
+header nav a:last-child { margin-right: 0; }
+main.wrap { padding-block: 3.5rem 5rem; }
+h1, h2 { font-family: 'GFS Neohellenic', Commissioner, sans-serif; line-height: 1.1; word-spacing: -.12em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 7vw, 3.75rem); }
+h2 { font-size: 1.75rem; margin-top: 2.75rem; }
+p, ul { margin-top: 1rem; max-width: 65ch; }
+ul { padding-left: 1.25rem; }
+li + li { margin-top: .5rem; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #4fa3a5; outline-offset: 3px; }
+.lead { font-size: 1.25rem; color: #545b78; }
+.intro { display: grid; gap: 3rem; align-items: center; }
+.intro img { width: min(17rem, 70vw); height: auto; }
+.facts { border-top: 2px solid #1a2140; margin-top: 3.5rem; }
+.facts div { display: grid; gap: .25rem 2rem; padding-block: 1.5rem; border-bottom: 1px solid #c9cfd8; }
+.facts dt { font: 700 1.35rem/1.25 'GFS Neohellenic', Commissioner, sans-serif; word-spacing: -.12em; }
+.facts dd { margin: 0; color: #545b78; max-width: 60ch; }
+@media (min-width: 48rem) {
+  .intro { grid-template-columns: 1fr auto; }
+  .facts div { grid-template-columns: 16rem 1fr; }
+}
