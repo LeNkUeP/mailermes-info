@@ -21,6 +21,7 @@
 <ul>
 <li><strong>Zugang:</strong> bei Google ein Zugriffsschlüssel, den Google nach deiner Zustimmung ausstellt, bei Web.de deine Adresse und ein App-Passwort. Dein Google-Passwort erfährt Mailermes nie.</li>
 <li><strong>Mails der letzten 90 Tage:</strong> Absender, Betreff, Eingangszeit, Lesestatus, die Kennung der Mail beim Anbieter und ein Ausschnitt von höchstens 200 Zeichen. Bereits geladene Einträge bleiben danach gespeichert.</li>
+<li><strong>Protokoll:</strong> Zeitpunkt und betroffene Mails jeder Löschaktion. Einträge gelöschter Mails bleiben bis zu 30 Tage gespeichert, damit du die Aktion zurücknehmen kannst.</li>
 </ul>
 <p>Vollständige Mailtexte und Anhänge werden nicht gespeichert.</p>
 
@@ -34,7 +35,7 @@
 <p>Mailermes gibt keine Daten an Dritte weiter. Es verbindet sich verschlüsselt mit deinem Mailanbieter, also mit Google oder Web.de, um Mails abzurufen und den Zugang zu prüfen.</p>
 
 <h2>Daten aus Google-Konten</h2>
-<p>Mailermes nutzt die Berechtigung <code>gmail.readonly</code>. Damit kann es Mails lesen, aber nicht verändern, löschen oder senden. Die Verwendung der von Google-APIs erhaltenen Informationen entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+<p>Mailermes nutzt die Berechtigung <code>gmail.modify</code>. Es liest damit Mails und verschiebt ausschließlich die, die du auswählst und bestätigst, in den Papierkorb von Gmail oder holt sie von dort zurück. Endgültig löschen kann es mit dieser Berechtigung nichts. Sie würde technisch auch das Senden erlauben, Mailermes nutzt das nicht. Die Verwendung der von Google-APIs erhaltenen Informationen entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
 
 <h2>Daten löschen und Zugriff widerrufen</h2>
 <ul>
