@@ -21,25 +21,32 @@
 <ul>
 <li><strong>Zugang:</strong> bei Google ein Zugriffsschlüssel, den Google nach deiner Zustimmung ausstellt, bei Web.de deine Adresse und ein App-Passwort. Dein Google-Passwort erfährt Mailermes nie.</li>
 <li><strong>Mails der letzten 90 Tage:</strong> Absender, Betreff, Eingangszeit, Lesestatus, die Kennung der Mail beim Anbieter und ein Ausschnitt von höchstens 200 Zeichen. Bereits geladene Einträge bleiben danach gespeichert.</li>
+<li><strong>Merkmale dieser Mails:</strong> ob du sie markiert oder beantwortet hast, ob sie einen Anhang haben und ob es Serienmails mit Abmeldelink sind. Bei Gmail kommt die Kategorie dazu, die Google vergeben hat, zum Beispiel „Werbung“ oder „Wichtig“.</li>
+<li><strong>Adressen, denen du schreibst:</strong> Mailermes liest beim ersten Abruf die Empfänger von bis zu 300 gesendeten Mails des letzten Jahres je Konto, danach die Empfänger neu gesendeter Mails. Gespeichert werden nur die Adressen. So landen Mails von Menschen, mit denen du schreibst, nicht bei den Löschvorschlägen.</li>
+<li><strong>Deine Einstellungen und Entscheidungen:</strong> Cluster mit Namen, Beschreibung und Regeln, die Zuordnung von Mails und welche Absender oder Mails du behalten oder aussortieren willst oder welche Absender nicht in einen Cluster passen.</li>
 <li><strong>Protokoll:</strong> Zeitpunkt und betroffene Mails jeder Löschaktion. Einträge gelöschter Mails bleiben bis zu 30 Tage gespeichert, damit du die Aktion zurücknehmen kannst.</li>
 </ul>
 <p>Vollständige Mailtexte und Anhänge werden nicht gespeichert.</p>
 
 <h2>Wofür die Daten verwendet werden</h2>
-<p>Nur dafür, dir deine Mails anzuzeigen, sie zu sortieren und beim Ausmisten zu helfen. Es gibt keine Werbung, keine Auswertung deines Verhaltens und kein Training von KI-Modellen mit deinen Daten.</p>
+<p>Nur dafür, dir deine Mails anzuzeigen, sie zu sortieren und beim Ausmisten zu helfen. Es gibt keine Werbung und keine Auswertung für andere Zwecke.</p>
+<p>Für Vorschläge vergleicht Mailermes Absender und Wörter aus Betreff und Ausschnitt mit deinen bisherigen Entscheidungen. Es berücksichtigt auch, welche Mails du gelesen oder gelöscht hast. Dieser Vergleich läuft nur auf deinem Rechner, wird jedes Mal neu berechnet und nicht gespeichert. Mailermes nutzt keinen KI-Dienst und trainiert mit deinen Daten keine KI-Modelle, die über deine eigene Nutzung hinausgehen. Gelöscht oder in einen Cluster einsortiert wird aufgrund eines Vorschlags nur, was du bestätigst.</p>
 
 <h2>Wo die Daten liegen</h2>
-<p>In einer Datenbank auf dem Rechner, auf dem Mailermes läuft. Zugangsdaten, Betreff und Ausschnitt sind mit AES-256-GCM verschlüsselt. Absender und Zeitpunkt sind es nicht, damit danach sortiert werden kann.</p>
+<p>In einer Datenbank auf dem Rechner, auf dem Mailermes läuft. Zugangsdaten, Betreff und Ausschnitt sind mit AES-256-GCM verschlüsselt. Alles andere ist es nicht, darunter Absender, Zeitpunkte, gemerkte Adressen, Cluster und Regeln. Danach muss Mailermes suchen und sortieren können.</p>
+<p>Mailermes legt einmal am Tag und vor größeren Updates eine Kopie dieser Datenbank an und behält die letzten sieben. Sie liegen auf demselben Rechner oder in dem Ordner, den du dafür einstellst, und sind genauso verschlüsselt wie die Datenbank selbst. Daten gelöschter Mails können darin länger als 30 Tage stehen, bis neuere Kopien die alten ersetzen.</p>
 
 <h2>Weitergabe</h2>
 <p>Mailermes gibt keine Daten an Dritte weiter. Es verbindet sich verschlüsselt mit deinem Mailanbieter, also mit Google oder Web.de, um Mails abzurufen und den Zugang zu prüfen.</p>
 
 <h2>Daten aus Google-Konten</h2>
-<p>Mailermes nutzt die Berechtigung <code>gmail.modify</code>. Es liest damit Mails und verschiebt ausschließlich die, die du auswählst und bestätigst, in den Papierkorb von Gmail oder holt sie von dort zurück. Endgültig löschen kann es mit dieser Berechtigung nichts. Sie würde technisch auch das Senden erlauben, Mailermes nutzt das nicht. Die Verwendung der von Google-APIs erhaltenen Informationen entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+<p>Mailermes nutzt die Berechtigung <code>gmail.modify</code>. Es liest damit eingegangene Mails und die Empfänger gesendeter Mails, wie oben beschrieben, und verschiebt ausschließlich die, die du auswählst und bestätigst, in den Papierkorb von Gmail oder holt sie von dort zurück. Endgültig löschen kann es mit dieser Berechtigung nichts. Sie würde technisch auch das Senden erlauben, Mailermes nutzt das nicht. Die Verwendung der von Google-APIs erhaltenen Informationen entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
 
 <h2>Daten löschen und Zugriff widerrufen</h2>
 <ul>
-<li>Trennst du ein Konto in Mailermes, werden Zugang und gespeicherte Mails dieses Kontos lokal gelöscht. Bei Google wird außerdem der Zugriff widerrufen.</li>
+<li>Trennst du ein Konto in Mailermes, werden Zugang und gespeicherte Mails dieses Kontos lokal gelöscht, auch in den Sicherungskopien. Ließ sich eine Kopie nicht ändern, weist Mailermes darauf hin. Bei Google wird außerdem der Zugriff widerrufen.</li>
+<li>Gemerkte Adressen, Cluster, Regeln, Entscheidungen über Absender und das Protokoll bleiben beim Trennen erhalten, denn sie gelten für alle Konten. Cluster, Regeln und Entscheidungen über Absender kannst du in Mailermes einzeln löschen oder zurücknehmen.</li>
+<li>Willst du alles löschen, entferne die Datenbank und den Ordner mit den Sicherungen von deinem Rechner.</li>
 <li>Den Zugriff auf Google kannst du auch selbst unter <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> beenden.</li>
 <li>Ein App-Passwort von Web.de löschst du dort in den Sicherheitseinstellungen.</li>
 </ul>
